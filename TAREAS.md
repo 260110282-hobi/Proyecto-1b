@@ -9,7 +9,7 @@
 |ID|Actividad|Responsable|Usuario de github|Revisor usuario|Estado|Enlace al PR|
 |---|---|---|---|---|---|---|
 |T01| Organización y asignaciones|Ruby|@260110282-hobi|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/4|
-|T02| Estructura inicial del proyecto|Ruby|@260110282-hobi|@herl0p|Pendiente|
+|T02| Estructura inicial del proyecto|Ruby|@260110282-hobi|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/1|
 |T03| Planteamiento del proyecto|Alan|@herl0p|@kimmy-star777|Pendiente|
 |T04| Metodología|Alan|@herl0p|@260110282-hobi|Pendiente|
 |T05| Tabla de integrantes|Kimberly|@kimmy-star777|@260110066-creator|Pendiente|
