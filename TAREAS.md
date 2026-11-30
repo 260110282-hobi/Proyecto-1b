@@ -23,4 +23,4 @@
 |T13| Estilos de la página web|Ruby|@260110282-hobi|260110066-creator|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/25|
 |T14| Presentación|Kimberly|@kimmy-star777|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/23
 |T15| Portada del repositorio|Kimberly|@kimmy-star777|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/27
-|T16| Revisión final|Ruby|@260110282-hobi|@Vanesa-Soto|Pendiente|
+|T16| Revisión final|Ruby|@260110282-hobi|@Vanesa-Soto|Integrada|N/A
