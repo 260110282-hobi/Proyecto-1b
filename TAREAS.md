@@ -16,11 +16,11 @@
 |T06| Programa Java 1|Felix|@260110066-creator|@Vanesa-Soto|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/6
 |T07| Documentación del problema 1|Kimberly|@kimmy-star777|@260110282-hobi|Pendiente|
 |T08| Pruebas del problema 1|Felix|@260110066-creator|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/8
-|T09| Programa Java 2|Vanesa|Vanesa-Soto|@260110066-creator|Pendiente|
+|T09| Programa Java 2|Vanesa|Vanesa-Soto|@260110066-creator|Integrada|
 |T10| Documentación del problema 2|Felix|@260110066-creator|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/10
-|T11| Pruebas del problema 2|Vanesa|@Vanesa-Soto|@260110282-hobi|Pendiente|
+|T11| Pruebas del problema 2|Vanesa|@Vanesa-Soto|@260110282-hobi|Integrada|
 |T12| Resultados y conclusión|Alan|@herl0p|@Vanesa-Soto|Pendiente|
 |T13| Estilos de la página web|Ruby|@260110282-hobi|260110066-creator|Pendiente|
-|T14| Presentación|Vanesa|@Vanesa-Soto|@kimmy-star777|Pendiente|
+|T14| Presentación|Vanesa|@Vanesa-Soto|@kimmy-star777|Integrada|
 |T15| Portada del repositorio|Kimberly|@kimmy-star777|@herl0p|Pendiente|
 |T16| Revisión final|Ruby|@260110282-hobi|@Vanesa-Soto|Pendiente|
