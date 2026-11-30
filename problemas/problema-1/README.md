@@ -57,6 +57,8 @@ Total a pagar = Precio base + Monto del impuesto
 
 - `&&` (AND): Comprueba que ambas condiciones sean verdaderas.
 - `^` (XOR): Comprueba que solamente una condición sea verdadera.
+=======
+- `^` (OR): Comprueba que solamente una condición sea verdadera.
 - `!`: Se utiliza para negar condiciones.
 - `==`: Compara valores.
 
