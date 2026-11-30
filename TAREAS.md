@@ -13,11 +13,11 @@
 |T03| Planteamiento del proyecto|Alan|@herl0p|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/9|
 |T04| Metodología|Alan|@herl0p|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/13|
 |T05| Tabla de integrantes|Kimberly|@kimmy-star777|@260110066-creator|Pendiente|
-|T06| Programa Java 1|Felix|@260110066-creator|@Vanesa-Soto|Pendiente|
+|T06| Programa Java 1|Felix|@260110066-creator|@Vanesa-Soto|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/6
 |T07| Documentación del problema 1|Kimberly|@kimmy-star777|@260110282-hobi|Pendiente|
-|T08| Pruebas del problema 1|Felix|@260110066-creator|@kimmy-star777|Pendiente|
+|T08| Pruebas del problema 1|Felix|@260110066-creator|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/8
 |T09| Programa Java 2|Vanesa|Vanesa-Soto|@260110066-creator|Pendiente|
-|T10| Documentación del problema 2|Felix|@260110066-creator|@260110282-hobi|Pendiente|
+|T10| Documentación del problema 2|Felix|@260110066-creator|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/10
 |T11| Pruebas del problema 2|Vanesa|@Vanesa-Soto|@260110282-hobi|Pendiente|
 |T12| Resultados y conclusión|Alan|@herl0p|@Vanesa-Soto|Pendiente|
 |T13| Estilos de la página web|Ruby|@260110282-hobi|260110066-creator|Pendiente|
