@@ -21,6 +21,6 @@
 |T11| Pruebas del problema 2|Vanesa|@Vanesa-Soto|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/11|
 |T12| Resultados y conclusión|Alan|@herl0p|@Vanesa-Soto|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/19|
 |T13| Estilos de la página web|Ruby|@260110282-hobi|260110066-creator|Pendiente|
-|T14| Presentación|Vanesa|@Vanesa-Soto|@kimmy-star777|Pendiente|
+|T14| Presentación|Kimberly|@kimmy-star777|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/23
 |T15| Portada del repositorio|Kimberly|@kimmy-star777|@herl0p|Pendiente|
 |T16| Revisión final|Ruby|@260110282-hobi|@Vanesa-Soto|Pendiente|
