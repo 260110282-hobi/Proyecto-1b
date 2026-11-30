@@ -121,8 +121,44 @@
         </section>
 
         <section id="resultados">
-            <h2>Resultados</h2>
-            <p>Los resultados de los dos problemas se agregarán aquí.</p>
+            <h2>Análisis de Resultados</h2>
+            <p>
+                Tras ejecutar las 20 corridas de prueba manuales (10 correspondientes al módulo geométrico y 10 al 
+                módulo lógico-financiero), se obtuvo un <strong>100% de coincidencia</strong> entre los cálculos 
+                realizados previamente a mano y los valores desplegados por ambos programas en consola.
+            </p>
+            <ul>
+                <li>
+                    <strong>Problema 1 (Cálculo Vectorial):</strong> Las pruebas confirmaron exactitud a 2 decimales 
+                    en los incrementos (&Delta;x, &Delta;y) y a 4 decimales en la distancia euclidiana, respondiendo 
+                    correctamente ante coordenadas en distintos cuadrantes, puntos coincidentes (distancia 0.0000 u), 
+                    magnitudes grandes (hasta 1536.5946 u) y diferencias mínimas de milésimas (0.0051 u).
+                </li>
+                <li>
+                    <strong>Problema 2 (Evaluación Lógica-Fiscal):</strong> Las 10 corridas verificaron el 
+                    cumplimiento estricto de las cuatro combinaciones de la tabla de verdad: exención del 0% cuando 
+                    <em>p</em> y <em>q</em> son verdaderas, tarifa preferencial del 8% mediante disyunción exclusiva 
+                    (<em>p</em> &oplus; <em>q</em>) y tarifa general del 16% cuando ambas son falsas.
+                </li>
+                <li>
+                    <strong>Dificultades y Limitaciones:</strong> Durante la integración inicial se detectaron 
+                    incompatibilidades de compilación por declaraciones de paquete innecesarias y la necesidad de 
+                    separar ambos módulos en clases independientes. Como limitación actual, ambos programas operan 
+                    exclusivamente por línea de comandos para un solo cálculo por ejecución y trabajan en 2 dimensiones 
+                    (R&sup2;) en el caso vectorial.
+                </li>
+            </ul>
+        </section>
+
+        <section id="conclusion">
+            <h2>Conclusión</h2>
+            <p>
+                Se cumplió satisfactoriamente el objetivo del proyecto al desarrollar dos aplicaciones en Java 
+                robustas, documentadas y verificadas mediante pruebas sistemáticas. La implementación de métodos 
+                de validación evitó interrupciones por entradas erróneas, mientras que el uso de ramas y 
+                <em>Pull Requests</em> en GitHub permitió integrar ordenadamente el código, las pruebas y la 
+                documentación web de todos los integrantes del equipo.
+            </p>
         </section>
     </main>
 </body>
