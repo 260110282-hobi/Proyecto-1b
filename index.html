@@ -47,41 +47,55 @@
                 apliquen fórmulas matemáticas y tablas de verdad de manera exacta.
             </p>
         </section>
-
         <section id="metodologia">
-            <h2>Metodología</h2>
+            <h2>Metodología (Enfoque de las 6D)</h2>
             <p>
-                El desarrollo del proyecto se estructuró en cuatro etapas colaborativas utilizando Git y GitHub 
-                como plataforma de control de versiones:
+                El desarrollo del proyecto se estructuró siguiendo las seis etapas de la metodología de 
+                resolución de problemas computacionales (<strong>Metodología de las 6D</strong>), integrando 
+                el control de versiones colaborativo en GitHub:
             </p>
             <ul>
                 <li>
-                    <strong>1. Análisis y Diseño:</strong> Se definieron los requerimientos funcionales, tipos de 
-                    datos y restricciones de entrada para cada problema. Para el Módulo 1 se diseñó una tabla de 
-                    verdad con proposiciones atómicas (<em>p</em> y <em>q</em>) para asignar tasas de 0%, 8% y 16%; 
-                    para el Módulo 2 se establecieron las ecuaciones de incremento vectorial (&Delta;x, &Delta;y) y 
-                    distancia euclidiana.
+                    <strong>1. Descripción del problema:</strong> Se identificó la necesidad de automatizar 
+                    dos procesos propensos a errores manuales: la evaluación de tasas de IVA (0%, 8% y 16%) 
+                    mediante criterios fiscales diferenciados y el cálculo de desplazamientos (&Delta;x, &Delta;y) 
+                    y distancias euclidianas entre dos puntos en el plano cartesiano bidimensional.
                 </li>
                 <li>
-                    <strong>2. Implementación en Java:</strong> Se programaron soluciones independientes 
-                    (<code>problema1.java</code> y <code>Modulo2_geometrico.java</code>) empleando programación modular, 
-                    estructuras de control iterativas y métodos dedicados de validación de entrada con la clase 
-                    <code>Scanner</code> para evitar fallos por tipos de datos incorrectos.
+                    <strong>2. Definición de la solución:</strong> Se establecieron los datos de entrada, 
+                    restricciones y salidas esperadas para cada módulo. En el Módulo Financiero se definieron 
+                    el precio base y las variables booleanas <em>p</em> (credencial vigente) y <em>q</em> 
+                    (producto educativo); en el Módulo Geométrico se especificaron las coordenadas reales 
+                    P<sub>1</sub>(x<sub>1</sub>, y<sub>1</sub>) y P<sub>2</sub>(x<sub>2</sub>, y<sub>2</sub>).
                 </li>
                 <li>
-                    <strong>3. Pruebas Manuales y Verificación:</strong> Antes de validar el código, se diseñaron 
-                    10 corridas de prueba manuales por problema (20 en total), incluyendo valores habituales, 
-                    decimales, casos límite y entradas inválidas, comparando el cálculo teórico contra la salida 
-                    real en consola.
+                    <strong>3. Diseño de la solución:</strong> Se formularon los modelos matemáticos y lógicos 
+                    antes de programar: una tabla de verdad basada en conjunción (<code>&amp;&amp;</code>) y 
+                    disyunción exclusiva (<code>^</code>) para el cálculo fiscal, y las ecuaciones cartesianas 
+                    de incrementos y distancia euclidiana ($d = \sqrt{\Delta x^2 + \Delta y^2}$) para el módulo 
+                    geométrico, estructurando algoritmos modulares con validación de entradas.
                 </li>
                 <li>
-                    <strong>4. Colaboración mediante Flujo Git:</strong> El equipo trabajó mediante ramas 
-                    específicas por tarea y revisiones cruzadas mediante <em>Pull Requests</em> antes de integrar 
-                    cada entregable a la rama principal <code>main</code>.
+                    <strong>4. Desarrollo de la solución:</strong> Se codificaron ambos programas en lenguaje 
+                    Java (<code>problema1.java</code> y <code>Modulo2_geometrico.java</code>) utilizando la 
+                    clase <code>Scanner</code>, estructuras condicionales e iterativas y métodos auxiliares de 
+                    validación (<code>leerNumero</code> y <code>leerCondicion</code>) para impedir fallos por 
+                    tipos de datos incorrectos.
+                </li>
+                <li>
+                    <strong>5. Depuración y pruebas:</strong> Se diseñaron y ejecutaron 20 corridas de prueba 
+                    manuales (10 por problema) abarcando combinaciones lógicas completas, valores decimales, 
+                    coordenadas en distintos cuadrantes, magnitudes elevadas y entradas inválidas, verificando 
+                    una coincidencia del 100% entre el cálculo teórico y la consola.
+                </li>
+                <li>
+                    <strong>6. Documentación:</strong> Se documentó el código fuente, los casos de prueba en 
+                    tablas Markdown y esta página web informativa mediante un repositorio distribuido en GitHub, 
+                    gestionando ramas específicas y revisiones cruzadas por <em>Pull Requests</em>.
                 </li>
             </ul>
         </section>
-
+        
         <section id="integrantes">
             <h2>Integrantes</h2>
             <div class="table-wrapper">
