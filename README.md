@@ -40,7 +40,7 @@
 | **Casos de prueba (Problema 2)** | Diez casos manuales con cálculo previo y comparación de resultados | [Corridas_problema2.docx](https://github.com/260110282-hobi/Proyecto-1b/blob/main/problemas/problema-2/Corridas_problema2.docx) |
 | **Presentación** | Versión final para exponer (12 minutos) | [docs/presentacion.pdf](https://github.com/260110282-hobi/Proyecto-1b/blob/main/docs/presentacion.pdf) |
 | **Registro de tareas** | Lista de tareas, responsables, revisores, estado y enlaces a los Pull Requests | [TAREAS.md](https://github.com/260110282-hobi/Proyecto-1b/blob/main/TAREAS.md) |
-| **Reporte completo** | Documento de investigación y desarrollo del proyecto | [docs/SimuVector_TIC_Reporte_Protocolo.pdf](https://github.com/260110282-hobi/Proyecto-1b/blob/main/docs/SimuVector_TIC_Reporte_Protocolo.pdf) |
+| **Reporte completo** | Documento de investigación y desarrollo del proyecto | [Reporte-Documentacion.pdf](https://github.com/260110282-hobi/Proyecto-1b/blob/main/docs/Reporte-Documentacion.pdf) |
 
 ---
 
@@ -61,6 +61,7 @@ java -cp problemas/problema-1/src Problema1
 # Compilar el Problema 2 (Módulo geométrico)
 javac problemas/problema-2/src/Problema2.java
 java -cp problemas/problema-2/src Problema2
+```
 
 ### Uso del programa
 1. Al iniciar, el programa muestra un menú con tres opciones.
