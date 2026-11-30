@@ -12,7 +12,7 @@
 |T02| Estructura inicial del proyecto|Ruby|@260110282-hobi|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/1|
 |T03| Planteamiento del proyecto|Alan|@herl0p|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/9|
 |T04| Metodología|Alan|@herl0p|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/13|
-|T05| Tabla de integrantes|Kimberly|@kimmy-star777|@260110066-creator|Pendiente|
+|T05| Tabla de integrantes|Kimberly|@kimmy-star777|@260110066-creator|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/15
 |T06| Programa Java 1|Felix|@260110066-creator|@Vanesa-Soto|Pendiente|
 |T07| Documentación del problema 1|Kimberly|@kimmy-star777|@260110282-hobi|Pendiente|
 |T08| Pruebas del problema 1|Felix|@260110066-creator|@kimmy-star777|Pendiente|
