@@ -41,6 +41,7 @@
 | **Presentación** | Versión final para exponer (12 minutos) | [presentacion/presentacion.pdf](https://github.com/260110282-hobi/Proyecto-1b/blob/main/presentacion/presentacion.pdf) |
 | **Registro de tareas** | Lista de tareas, responsables, revisores, estado y enlaces a los Pull Requests | [TAREAS.md](https://github.com/260110282-hobi/Proyecto-1b/blob/main/TAREAS.md) |
 | **Reporte completo** | Documento de investigación y desarrollo del proyecto | [Reporte-Documentacion.pdf](https://github.com/260110282-hobi/Proyecto-1b/blob/main/docs/Reporte-Documentacion.pdf) |
+| **Revisión final** | Lista de cotejo y validación final del repositorio | [REVISION-FINAL.md](https://github.com/260110282-hobi/Proyecto-1b/blob/main/REVISION-FINAL.md) |
 
 ---
 
